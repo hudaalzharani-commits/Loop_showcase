@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/loop-project-banner.svg" alt="LOOP — Learn · Build · Grow" width="100%" />
+  <img src="./assets/loop-banner.png" alt="LOOP: find your hackathon team, build it, win it together" width="100%" />
 </p>
 
 # LOOP
