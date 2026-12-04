@@ -1,24 +1,17 @@
 # Screenshots
 
-iPhone captures for the LOOP showcase. They will be added after the App Store launch.
-
-## Recommended gallery
+iPhone captures of LOOP in Arabic, taken with test accounts. The phone status bar is cropped out.
 
 | File | Screen |
 |------|--------|
-| `01-welcome.png` | Welcome / sign in |
-| `02-onboarding.png` | Onboarding: what you bring and what you need |
-| `03-home.png` | Home |
-| `04-discover-card.png` | Discover match card (fit %, why you fit) |
-| `05-match-moment.png` | Match moment |
-| `06-partner-chat-dice.png` | Partner chat with the challenge dice |
-| `07-hackathons.png` | Hackathon events and teams |
-| `08-team-group-voice.png` | Team group with live voice |
-| `09-communities-feed.png` | Communities feed and "Looking for" posts |
-| `10-profile.png` | Profile |
+| `01-home.jpg` | Home: what is waiting for you, people to build with, Today |
+| `02-hackathons.jpg` | Open hackathons with filters, find a team or post what your team needs |
+| `03-post-what-you-need.jpg` | Post what your team needs: type, roles, details |
+| `04-partner-request.jpg` | A "looking for" request with "I'm interested" |
+| `05-team-complete.jpg` | Team complete moment: every seat filled |
+| `06-project-done.jpg` | Project done moment |
+| `07-win-moment.jpg` | We won: trophy, The Loop Times poster, share |
+| `08-profile.jpg` | Profile: streak flame, info row, streak card, badges |
+| `09-github-verified.jpg` | Verified GitHub: contributions, languages, repositories |
 
-## Capture notes
-
-- Capture in Arabic and in English (pairs: `04-discover-card-ar.png`, `04-discover-card-en.png`)
-- Use demo accounts only: no real members, emails, chats, or reports
-- Keep filenames stable so README links don't break
+Keep filenames stable so README links don't break.
