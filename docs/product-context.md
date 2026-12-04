@@ -2,7 +2,7 @@
 
 ## What is LOOP?
 
-**LOOP** is an iPhone app for students and early builders in Saudi Arabia who want to **build real things with other people**: find a build partner, join a hackathon team, and actually start working together.
+**LOOP** is the hackathon app for students and builders in Saudi Arabia: find a hackathon, form a team with the roles it is missing, and **build the project together** until the results. Build partners and challenges help members find people and start working before and between hackathons.
 
 It is Arabic-first (written in a natural Saudi tone, not translated) with a full English mode.
 
@@ -25,10 +25,10 @@ LOOP answers one question:
 |-----------|-------------|
 | **Complete each other** | Matching pairs what you offer with what someone needs, and says why in one line |
 | **Start, don't just match** | Every new partnership gets a first thing to build (the challenge dice) |
-| **Structure for teams** | Open seats per role, join requests, capacity, and a team space with voice |
+| **Structure for teams** | Open seats per role, join requests, capacity, and a team workspace with voice, whiteboard, tasks and a countdown |
 | **Members grow it** | Share links solve the sharer's own need ("we need a designer"), so growth comes from use |
 | **Safe by default** | Content filter, report and block everywhere, a 24h review promise |
-| **Measure the real thing** | Success is partnerships that start working, not sign-ups |
+| **Measure the real thing** | Success is teams that finish a project, not sign-ups |
 
 ## Target Users
 

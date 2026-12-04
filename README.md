@@ -136,7 +136,7 @@ More: [System Architecture Overview](./architecture/system-architecture-overview
 
 ## Product Experience
 
-From the iPhone app in Arabic, with test accounts.
+From the iPhone app in Arabic. Other members, team names and the hackathon win shown are test data; Profile and Verified GitHub show the founder's own profile.
 
 <table>
   <tr>

@@ -30,7 +30,8 @@ This is a common developer community pattern: the need is real, but the **path f
 | 2 | Peers filter discovery by “need teammates” | Intent-aligned browsing |
 | 3 | **Request to Join** with confirm flow | Explicit intent, less spam |
 | 4 | Owner accepts → membership + capacity check | Safe team growth |
-| 5 | Partnership / team chat opens | Collaboration starts with context |
+| 5 | Team workspace opens: chat, voice, whiteboard, tasks, countdown | Collaboration starts with context |
+| 6 | Project done and verified win moments | The team's work is recognised |
 
 **Result:** Faster clarity, fairer recruiting, and a path from “looking” to “building.”
 
@@ -42,8 +43,8 @@ This is a common developer community pattern: the need is real, but the **path f
 Scattered posts        →  Intent-based discovery
 Vague DMs              →  Structured requests
 Informal team size     →  Capacity-aware membership
-Match and disappear    →  Chat + active team badge
-Silent community pulse →  Live Loop signals
+Match and disappear    →  Team workspace with tasks and a deadline
+Unseen results         →  Project done moments + verified trophies
 ```
 
 > *“LOOP doesn’t invent community — it gives community a product shape.”*

@@ -36,9 +36,9 @@ When an owner accepts a pending request:
 
 1. **Membership** is created for the requester
 2. **Capacity** is re-checked; further accepts may close recruiting
-3. **Partnership / team chat** context opens
+3. **Team workspace** opens: chat, live voice, whiteboard, tasks and a countdown
 4. **Notifications** inform both sides
-5. **Profile badge** can reflect Active Hackathon Team status
+5. When every seat is filled, the team sees a **team complete** moment
 
 ## Decline / Cancel / Expire
 

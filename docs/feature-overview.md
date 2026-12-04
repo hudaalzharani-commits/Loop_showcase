@@ -1,6 +1,6 @@
 # Feature Overview
 
-LOOP's iPhone app, as shipped to the TestFlight beta (November 2026).
+LOOP's iPhone app, live on the App Store in Saudi Arabia (December 2026). Hackathons are the core of the product; the other capabilities feed into finding a team and building together.
 
 ## Core Capabilities
 
@@ -22,7 +22,9 @@ Inside the partner chat, the pair rolls a real problem to build together, with s
 
 ### 5. Hackathon teams
 
-Hackathon events with their state (open, closing soon, upcoming). Team listings show open seats per role and are hidden once full. Members send join requests, and the owner accepts or declines. Accepted members get a team group with chat and **live voice**.
+Open Saudi hackathons with an "All" view and a "Closing soon" filter. Team listings show open seats per role and are hidden once full. Members send join requests, and the owner accepts or declines. Accepted members get a team workspace with chat, **live voice**, a shared whiteboard, tasks with owners and a countdown to the team's deadline.
+
+Full-screen moments mark a complete team and a finished project. A team that places can report the win; once staff verify it, it becomes a trophy on each member's profile.
 
 ### 6. Communities
 
@@ -34,7 +36,7 @@ Every profile, team, hackathon and post can be shared as a link with a ready mes
 
 ### 8. Profiles
 
-What you're building, roles, interests, projects and GitHub. Counts of hackathons joined, build partners and projects. An Early Builder badge for the first members.
+What you're building, roles, interests, projects and verified GitHub activity. A streak based on real work such as GitHub commits, counts of build partners and projects, badges, and trophies from verified wins. An Early Builder badge for the first members.
 
 ### 9. Safety
 
@@ -42,7 +44,7 @@ Text and images are filtered before they're posted. Report and block are availab
 
 ### 10. Admin and metrics
 
-A staff admin on the web covers users, reports, communities and support tickets. It also shows the pilot metrics: partnerships that started real work, week-1 return, weekly active collaborations, sign-ups from shared links, and report response time.
+A staff admin on the web covers users, reports, communities and support tickets. It also shows product metrics such as week-1 return, sign-ups from shared links and report response time.
 
 ## Capability Map
 
@@ -51,7 +53,8 @@ A staff admin on the web covers users, reports, communities and support tickets.
 | **Discover** | Find people who complete you |
 | **Partnerships** | Turn a match into a private working space |
 | **Dice challenges** | Give every new pair a first thing to build |
-| **Hackathon teams** | Recruit and join with structure and capacity |
+| **Hackathon teams** | Recruit and join with structure and capacity, then build in a shared workspace |
+| **Moments and trophies** | Mark a complete team, a finished project and a verified win |
 | **Communities** | Ask, share progress, find people in public |
 | **Share links** | Let members grow LOOP by solving their own needs |
 | **Safety** | Keep a community of strangers safe |
