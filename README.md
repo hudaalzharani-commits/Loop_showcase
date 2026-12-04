@@ -38,7 +38,7 @@ LOOP treats the whole journey as one product:
 ## Product Flow
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Open hackathon"] --> B["Find a team or<br/>post open roles"]
     B --> C{"Request<br/>accepted?"}
     C -->|No| B
